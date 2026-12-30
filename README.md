@@ -1,11 +1,13 @@
 # RDM facile
 
 > **EN** · Free structural calculation tools for engineering students and engineers. Pick a standard shape or type the coordinates of a cross-section, get its area, inertia and section moduli in seconds, on your phone or computer.
+>
 > **FR** · Outils gratuits de calcul de structures pour les étudiants et les ingénieurs. Choisissez une forme type ou saisissez les coordonnées d'une section, obtenez son aire, son inertie et ses modules en quelques secondes, sur téléphone ou ordinateur.
 
 ![Django](https://img.shields.io/badge/Django-DRF-092E20?logo=django) ![Vue](https://img.shields.io/badge/Vue_3-4FC08D?logo=vuedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Status](https://img.shields.io/badge/status-in_development-orange)
 
 > **Showcase repository.** The source code is private; this page presents the product.
+>
 > **Dépôt vitrine.** Le code source est privé ; cette page présente le produit.
 
 **Try it / Essayer :** [rdm-facile.pages.dev](https://rdm-facile.pages.dev) (early version / première version)
